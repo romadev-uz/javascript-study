@@ -1,0 +1,142 @@
+/* ================================================================
+   JS Start — Navbar.css
+   ================================================================ */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  background: rgba(8, 8, 8, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 2rem;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.logo {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+}
+.logo-accent {
+  color: var(--accent);
+}
+
+.nav-list {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+}
+.nav-list a {
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background var(--transition), color var(--transition);
+  color: var(--text);
+  text-decoration: none;
+}
+.nav-list a:hover {
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+
+.nav-cta {
+  background: var(--accent) !important;
+  color: #111 !important;
+  font-weight: 600 !important;
+  margin-left: 0.5rem;
+}
+.nav-cta:hover {
+  background: #ffe940 !important;
+}
+
+.nav-back-dash {
+  background: transparent !important;
+  border: 1.5px solid var(--accent);
+  color: var(--accent) !important;
+  font-weight: 600 !important;
+  margin-left: 0.5rem;
+}
+.nav-back-dash:hover {
+  background: var(--accent-dim) !important;
+}
+
+/* Hamburger (CSS checkbox hack) */
+.nav-toggle { display: none; }
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  z-index: 10;
+}
+.hamburger span {
+  display: block;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--text);
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+@media (max-width: 768px) {
+  .hamburger { display: flex; }
+
+  nav {
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: rgba(8, 8, 8, 0.97);
+    border-bottom: 1px solid var(--border);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+
+  nav.open {
+    max-height: 400px;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 1rem 2rem 1.5rem;
+  }
+  .nav-list a {
+    padding: 0.7rem 0;
+    width: 100%;
+    font-size: 1rem;
+  }
+  .nav-cta {
+    background: transparent !important;
+    color: var(--accent) !important;
+    border: none;
+    margin-left: 0;
+    padding: 0.7rem 0;
+  }
+  .nav-back-dash {
+    border: none;
+    margin-left: 0;
+    padding: 0.7rem 0;
+  }
+
+  .nav-toggle:checked + .hamburger span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .nav-toggle:checked + .hamburger span:nth-child(2) { opacity: 0; }
+  .nav-toggle:checked + .hamburger span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+}

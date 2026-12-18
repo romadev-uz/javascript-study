@@ -1,0 +1,63 @@
+/* ================================================================
+   JS Start — PracticeCard.css
+   ================================================================ */
+
+.practice-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.practice-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.practice-card.completed {
+  border-color: rgba(40, 200, 64, 0.3);
+}
+
+.practice-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.practice-title {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.practice-desc {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.practice-hint {
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid var(--accent);
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  color: var(--text);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.practice-editor-wrap .code-editor-container {
+  margin: 0; /* ichkaridagi marginni olib tashlaymiz */
+}
+
+.practice-msg {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  text-align: center;
+}
+
+.text-accent { color: var(--accent); background: rgba(247, 223, 30, 0.1); }
+.text-error { color: var(--error); background: rgba(255, 95, 87, 0.1); }
+.text-success { color: var(--success); background: rgba(40, 200, 64, 0.1); }

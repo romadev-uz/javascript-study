@@ -1,0 +1,106 @@
+/* ================================================================
+   JS Start — responsive.css
+   Breakpoints va media queries
+   ================================================================ */
+
+/* ----------------------------------------------------------------
+   Breakpoints:
+   --mobile:  < 600px
+   --tablet:  600px – 960px
+   --desktop: > 960px
+   ---------------------------------------------------------------- */
+
+/* Tablet */
+@media (max-width: 960px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+  }
+  .terminal-hero {
+    display: none;
+  }
+  .demo-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .section {
+    padding: 3.5rem 1.25rem;
+  }
+  .hero-section {
+    padding: 3rem 1.25rem;
+  }
+  .hero-btns {
+    flex-direction: column;
+  }
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .welcome-content {
+    flex-direction: column;
+  }
+  .progress-card-widget {
+    width: 100%;
+    min-width: unset;
+  }
+  .profile-card-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  h1 {
+    font-size: 1.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-box {
+    padding: 1.5rem 1.25rem !important;
+  }
+  .auth-title {
+    font-size: 1.25rem;
+  }
+  .lesson-nav-buttons {
+    flex-direction: column;
+  }
+  .admin-table-wrap {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 380px) {
+  h1 { font-size: 1.7rem; }
+}
+
+/* ----------------------------------------------------------------
+   Dashboard header user area (mobile menyudan ko'rinadi)
+   ---------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .db-user-area-desktop {
+    display: none;
+  }
+}
+
+/* ----------------------------------------------------------------
+   Admin panel sidebar (mobile'da collapsible)
+   ---------------------------------------------------------------- */
+@media (max-width: 800px) {
+  .admin-sidebar {
+    position: fixed;
+    left: -260px;
+    top: var(--header-height);
+    height: calc(100vh - var(--header-height));
+    z-index: 800;
+    transition: left var(--transition-lg);
+  }
+  .admin-sidebar.open {
+    left: 0;
+  }
+  .admin-content {
+    margin-left: 0 !important;
+  }
+}

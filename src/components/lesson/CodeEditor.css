@@ -1,0 +1,97 @@
+/* ================================================================
+   JS Start — CodeEditor.css
+   ================================================================ */
+
+.code-editor-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.code-editor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: #111;
+  border-bottom: 1px solid var(--border);
+}
+
+.code-editor-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.code-editor-body {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  min-height: 250px;
+}
+
+.code-textarea {
+  background: #1a1a1a;
+  color: #cdd6f4;
+  font-family: var(--font-code);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  padding: 1.25rem;
+  border: none;
+  resize: vertical;
+  outline: none;
+  min-height: 250px;
+  border-right: 1px solid var(--border);
+}
+
+.code-output-panel {
+  background: #0f0f0f;
+  display: flex;
+  flex-direction: column;
+}
+
+.output-label {
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid var(--border);
+}
+
+.output-content {
+  padding: 1rem;
+  flex: 1;
+  font-family: var(--font-code);
+  font-size: 0.85rem;
+  color: #a6e3a1; /* default green-ish output */
+  overflow-y: auto;
+  max-height: 400px;
+}
+
+.output-empty {
+  color: #555;
+  font-style: italic;
+}
+
+.output-line {
+  margin-bottom: 0.25rem;
+  word-break: break-all;
+}
+.output-line.text-error {
+  color: #ff5f57;
+}
+
+@media (max-width: 768px) {
+  .code-editor-body {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+  }
+  .code-textarea {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}

@@ -1,0 +1,16 @@
+/* ================================================================
+   JS Start — PracticePage.css
+   ================================================================ */
+
+.practice-page {
+  padding: 3rem 1rem;
+  min-height: calc(100vh - var(--header-height));
+}
+
+.practice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}

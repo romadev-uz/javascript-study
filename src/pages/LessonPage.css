@@ -1,0 +1,148 @@
+/* ================================================================
+   JS Start — LessonPage.css
+   ================================================================ */
+
+.lesson-page {
+  padding: 2rem 1rem 4rem;
+  min-height: calc(100vh - var(--header-height));
+}
+
+.lesson-top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.back-link {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color var(--transition);
+}
+.back-link:hover {
+  color: var(--white);
+}
+
+.lesson-title {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.lesson-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+.badge-pill {
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.badge-pill.beginner { background: rgba(40, 200, 64, 0.15); color: var(--success); }
+.badge-pill.intermediate { background: rgba(247, 223, 30, 0.15); color: var(--accent); }
+.badge-pill.advanced { background: rgba(255, 95, 87, 0.15); color: var(--error); }
+
+.lesson-tabs {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.75rem 0;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color var(--transition), border-color var(--transition);
+}
+.tab-btn:hover {
+  color: var(--white);
+}
+.tab-btn.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.content-h2 {
+  font-size: 1.5rem;
+  margin: 2rem 0 1rem;
+  color: var(--white);
+}
+.content-p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text);
+  margin-bottom: 1.25rem;
+}
+.content-ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+.content-ul li {
+  margin-bottom: 0.5rem;
+}
+
+.highlight-box {
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  margin: 1.5rem 0;
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 4px solid var(--border);
+}
+.highlight-box.info { border-left-color: #00bcd4; background: rgba(0, 188, 212, 0.05); }
+.highlight-box.remember { border-left-color: var(--accent); background: rgba(247, 223, 30, 0.05); }
+.highlight-box.practice { border-left-color: var(--success); background: rgba(40, 200, 64, 0.05); }
+
+.hl-title {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+}
+
+.static-code-block {
+  background: #111;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.static-code-label {
+  background: #1a1a1a;
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+}
+.static-code-block pre {
+  padding: 1.25rem;
+  margin: 0;
+  overflow-x: auto;
+}
+.static-code-block code {
+  font-family: var(--font-code);
+  font-size: 0.9rem;
+  color: #cdd6f4;
+}
+
+.lesson-bottom-nav {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  .lesson-title { font-size: 1.75rem; }
+  .content-h2 { font-size: 1.25rem; }
+  .content-p { font-size: 0.95rem; }
+}

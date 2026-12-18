@@ -1,0 +1,43 @@
+/* ================================================================
+   JS Start — NoteEditor.css
+   ================================================================ */
+
+.note-editor {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+.note-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.note-header h4 {
+  margin: 0;
+  color: var(--accent);
+}
+
+.save-status {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.note-textarea {
+  min-height: 150px;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.02);
+}
+.note-textarea:focus {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.note-footer {
+  display: flex;
+  justify-content: flex-end;
+}

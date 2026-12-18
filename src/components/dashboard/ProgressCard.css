@@ -1,0 +1,29 @@
+/* ================================================================
+   JS Start — ProgressCard.css
+   ================================================================ */
+
+.progress-card-widget {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  min-width: 260px;
+  flex-shrink: 0;
+  box-shadow: var(--shadow);
+}
+
+.progress-label {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+.progress-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.done-count {
+  font-size: 1.1rem;
+}

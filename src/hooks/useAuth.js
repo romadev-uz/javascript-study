@@ -1,0 +1,15 @@
+/* ================================================================
+   JS Start — useAuth.js
+   AuthContext'dan foydalanish uchun qulay hook.
+   ================================================================ */
+
+import { useContext } from 'react';
+import { AuthContext } from '../context/AuthContextValue.js';
+
+export function useAuth() {
+  const ctx = useContext(AuthContext);
+  if (!ctx) {
+    throw new Error('useAuth must be used within <AuthProvider>');
+  }
+  return ctx;
+}

@@ -1,0 +1,62 @@
+/* ================================================================
+   JS Start — DashboardPage.css
+   ================================================================ */
+
+.dashboard-page {
+  padding: 3rem 2rem;
+  min-height: calc(100vh - var(--header-height));
+}
+
+.dashboard-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.welcome-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+}
+
+.welcome-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .welcome-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.dashboard-summary { margin-bottom: 2rem; }
+.dashboard-quick-info {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+}
+.dashboard-quick-info p {
+  margin: 0;
+  padding: .9rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--muted);
+  font-size: .9rem;
+}
+.dashboard-quick-info strong { color: var(--text); }
+@media (max-width: 760px) {
+  .dashboard-quick-info { grid-template-columns: 1fr; }
+}
